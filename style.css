@@ -1,0 +1,828 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Rubik", sans-serif;
+    scroll-behavior: smooth;
+
+}
+
+/* الهيرو سكشن*/
+
+.header-hero{
+    background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url(img/background-2.jpeg);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+
+
+
+.header{
+    width: 85%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+
+}
+
+
+.header .logo,.navbar{
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.header .logo{
+font-size: 16px;
+color: hsl(348, 100%, 59%);
+text-shadow: 2px 2px 2px #000;
+}
+
+
+
+ul{
+    list-style: none;
+    display: flex;
+    padding: 5px;
+
+}
+
+li{
+    padding: 20px;
+    font-size: 18px;
+    color: #fff;
+}
+
+
+ li a {
+  position: relative;
+  color: white;
+  text-decoration: none;
+
+}
+
+ li a:hover {
+  color:  hsl(348, 100%, 59%);
+  transform: 0.2s;
+}
+
+
+.description_header{
+    text-align: center;
+    margin-top: 180px;
+
+   
+}
+
+.description_header h1{
+    color: hsl(348, 100%, 59%);
+    font-size: 70px;
+    text-transform: uppercase;
+    margin: 25px 0px;
+}
+
+.description_header p{
+        font-size: 40px;
+    color: #fff;
+}
+
+
+
+ .description_header .typeing {
+    margin: auto; 
+   color: #fff;
+    font-size: 40px;
+    white-space: nowrap;
+    overflow: hidden;
+    border-right: 3px solid #fff; 
+    animation: typing 7s steps(22, end) infinite alternate,
+                blink 0.6s step-end infinite;
+}
+
+@keyframes typing {
+  0%   { width: 0 }
+  50%  { width: 22ch } 
+  100% { width: 0 }    
+}
+
+@keyframes blink {
+  from, to { border-color: transparent }
+  50% { border-color: #fff }
+}
+
+/*السكشن التاني*/
+
+#about {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    margin: 50px auto;
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+}
+
+#about .card {
+    position: relative;
+    width: 400px;
+    height: 400px;
+
+
+
+}
+
+
+#about .card img{
+    width: 400px;
+    height: 400px;
+    border-radius:10px;
+    position: relative;
+
+
+}
+
+#about .card .content{
+    width: 400px;
+    height: 400px;
+        border-radius:10px;
+
+    position: absolute;
+    top: 0; 
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    opacity: 0;
+    transition:  0.4s;
+
+}
+
+#about .card .content:hover{
+    opacity: 1;
+}
+
+
+#about .card .content a i{
+    color: #fff;
+    font-size: 20px;
+    margin: 0px 20px;
+}
+
+#about .card .content a i:hover{
+    color: hsl(348, 100%, 59%);
+}
+
+
+#about .about{
+    width:750px;
+    margin-left: 60px;
+}
+
+#about .about .about_content h1{
+    font-size: 35px;
+    margin-top: 10px;
+    border-left: #e91e63 8px solid;
+    padding-left: 10px;
+}
+
+#about .about .about_content p{
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+#about .about-info{
+    display: flex;
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+    gap: 150px;
+}
+
+
+#about .about-info {
+    margin-top: 30px;
+    width: fit-content;
+   
+}
+
+#about .about-info .about_content_1 span{
+    font-size: 18px;
+    font-weight: bold;
+    color:#000 ;
+    padding-bottom: 10px;
+
+}
+
+#about .about-info .about_content_2 span{
+    font-size: 18px;
+    font-weight: bold;
+    color:#000 ;
+    padding-bottom: 10px;
+
+}
+
+#about .about-info .about_content_1 p{
+    font-size: 18px;
+    color: hsl(0, 0%, 24%);
+    padding-bottom: 10px;
+
+}
+
+#about .about-info .about_content_2 p{
+    font-size: 18px;
+    color: hsl(0, 0%, 24%);   
+    padding-bottom: 10px;
+
+}
+
+
+
+#about .btns .button {
+  position: relative;
+  overflow: hidden;
+  height: 3rem;
+  padding: 0 2rem;
+  border-radius: 10px;
+  background: #ff305b;
+  font-size: 17px;
+  background-size: 400%;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  margin-top: 30px;
+  margin-right: 80px;
+}
+
+#about .btns .button a {
+color: #fff;
+text-decoration: none;
+}
+
+#about .btns .button:hover::before {
+  transform: scaleX(1);
+}
+
+#about .btns .button-content {
+  position: relative;
+  z-index: 1;
+}
+
+ #about .btns .button::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  width: 100%;
+  height: inherit;
+  border-radius: inherit;
+  background: linear-gradient(
+    82.3deg,
+    hsl(348, 100%, 59%) 10.8%,
+    rgba(99, 88, 238, 1) 94.3%
+  );
+  transition: all 0.475s;
+}
+
+
+/*السكشن التالت*/
+
+#Our_Services .content{
+    width: 100%;
+    background-color: #f1f1f1;
+}
+
+#Our_Services .content .title{
+    max-width: 1200px;
+    margin: auto;
+    background-color: #f1f1f1;
+}
+
+#Our_Services .title h1{
+    font-size: 40px;
+    padding-top: 50px;
+    text-align: center;
+}
+
+#Our_Services .title .devs_1{
+    width: 200px;
+    height: 2px;
+    background-color: hsl(348, 100%, 59%);
+    margin: 10px auto;
+}
+
+#Our_Services .title .devs_2{
+    width: 100px;
+    height: 1px;
+    background-color: hsl(348, 100%, 59%);
+    margin: 10px auto;
+}
+
+#Our_Services .title .devs_3{
+    width: 200px;
+    height: 2px;
+    background-color: hsl(348, 100%, 59%);
+    margin: 10px auto;
+
+}
+
+
+#Our_Services .content .cards{
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    padding-bottom: 50px;
+    margin-top: 50px;
+}
+
+#Our_Services .content .cards .card1{
+    width: 250px;
+    height: fit-content ;
+    align-items: center;
+    padding: 20px;
+    background-color: #f1f1f1;
+    text-align: center;
+}
+
+#Our_Services .content .cards .card1:hover{
+    background-color: #f1f1f1;
+    border-radius: 20px;
+    box-shadow: hsla(0, 0%, 0%, 0.286) 0px 0px 10px 0px;
+}
+
+#Our_Services .content .cards .card1 img {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 15px;
+
+
+}
+
+#Our_Services .content .cards .card1 h3 {
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+#Our_Services .content .cards .card1 p {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+
+/*السكشن الرابع*/
+
+#Our_Portfolio .content{
+    width: 100%;
+    background-color: #ffffff;
+}
+
+#Our_Portfolio .content .title{
+    max-width: 1200px;
+    margin: auto;
+    background-color: #ffffff;
+}
+
+#Our_Portfolio .title h1{
+    font-size: 40px;
+    padding-top: 50px;
+    text-align: center;
+}
+
+#Our_Portfolio .title .devs_1{
+    width: 200px;
+    height: 2px;
+    background-color: hsl(348, 100%, 59%);
+    margin: 10px auto;
+}
+
+#Our_Portfolio .title .devs_2{
+    width: 100px;
+    height: 1px;
+    background-color: hsl(348, 100%, 59%);
+    margin: 10px auto;
+}
+
+#Our_Portfolio .title .devs_3{
+    width: 200px;
+    height: 2px;
+    background-color: hsl(348, 100%, 59%);
+    margin: 10px auto;
+
+}
+
+
+#Our_Portfolio .content .pragraphs{
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    padding-bottom: 20px;
+    margin-top: 40px;
+    text-align: center;
+    font-size: 20px;
+}
+
+
+
+#Our_Portfolio .content .pragraphs p:hover{
+    color:hsl(348, 100%, 59%) ;
+}
+
+#Our_Portfolio .content .catalog{
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 70px;
+    margin-top: 25px;
+}
+
+#Our_Portfolio .content .catalog img{
+    margin: auto;
+    width: 350px;
+    border-radius: 5px;
+    position: relative;
+
+
+}
+
+/*السكشن الخامس*/
+
+
+#info
+{
+    width: 100%;
+    background-color: #f1f1f1;
+}
+
+
+
+#info .content{
+    max-width: 1100px;
+    background-color: #f1f1f1;
+    margin: auto;
+    padding: 50px 0px 50px 0px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 30px;
+    text-align: center;
+    font-size: 20px;
+    margin-top: 50px;
+}
+
+#info .content .card h3,p{
+margin-bottom: 10px;
+}
+
+
+
+/*السكشن السادس*/
+
+#feedback{
+    max-width: 1200px;
+    margin: auto;
+    background-color: #fff;
+}
+
+#feedback .content .title h1{
+    font-size: 40px;
+    padding-top: 50px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+#feedback .content .title .devs_1{
+    width: 200px;
+    height: 2px;
+    background-color: hsl(348, 100%, 59%);
+    margin: 10px auto;
+}
+
+#feedback .content .title .devs_2{
+    width: 100px;
+    height: 1px;
+    background-color: hsl(348, 100%, 59%);
+    margin: 10px auto;
+}
+
+#feedback .content .title .devs_3{
+    width: 200px;
+    height: 2px;
+    background-color: hsl(348, 100%, 59%);
+    margin: 10px auto;
+
+}
+
+
+
+#feedback .content .testimonial-card {
+    position: relative;
+    background-color: #f3f3f3;
+    border-radius: 8px;
+    padding: 20px 20px 20px 120px;
+    display: flex;
+    align-items: center;
+    max-width: 600px;
+    min-height: 200px;
+    font-family: Arial, sans-serif;
+    margin: 50px auto;
+}
+
+.corner {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    border-top: 150px solid #e91e63; /* لون المثلث */
+    border-right: 150px solid transparent;
+    border-top-left-radius: 8px;
+}
+
+.profile-pic {
+    position: absolute;
+    top: 30px;
+    left: 20px;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid #fff;
+    z-index: 1;
+}
+
+.profile-pic img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-content {
+    margin-left: 20px;
+}
+
+.card-content h3 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.location {
+    font-size: 14px;
+    color: gray;
+    margin: 5px 0;
+}
+
+.description {
+    font-size: 14px;
+    color: #555;
+    margin: 10px 0;
+}
+
+.stars {
+    color: gold;
+    font-size: 16px;
+}
+
+
+
+/*السكشن السابع*/
+
+
+
+#Our_Blog .content{
+    background-color: #f1f1f1;
+    padding-bottom: 50px;
+}
+
+
+
+#Our_Blog .content .title_1 h1{
+    font-size: 40px;
+    padding-top: 50px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+#Our_Blog .content .title_1 .devs_1{
+    width: 200px;
+    height: 2px;
+    background-color: hsl(348, 100%, 59%);
+    margin: 10px auto;
+}
+
+#Our_Blog .content .title_1 .devs_2{
+    width: 100px;
+    height: 1px;
+    background-color: hsl(348, 100%, 59%);
+    margin: 10px auto;
+}
+
+#Our_Blog .content .title_1 .devs_3{
+    width: 200px;
+    height: 2px;
+    background-color: hsl(348, 100%, 59%);
+    margin: 10px auto;
+
+}
+
+#Our_Blog .content .cards {
+    display: flex;
+    gap: 60px; /* المسافة بين الكروت */
+    justify-content: center;
+    flex-wrap: wrap; /* يخليهم ينزلوا تحت لو الشاشة صغيرة */
+    margin-top: 30px;
+}
+
+#Our_Blog .content .cards .card {
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    border-radius: 4px;
+    overflow: hidden;
+    width: 360px;
+    display: flex;
+    flex-direction: column;
+}
+
+#Our_Blog .content .cards .card img, 
+#Our_Blog .content .cards .card iframe {
+    width: 100%;
+    height: 202px;
+    object-fit: cover;
+    border: none;
+}
+
+#Our_Blog .content .cards .card .card-content {
+    padding: 15px;
+}
+
+#Our_Blog .content .cards .card .card-content .date {
+    color: #777;
+    font-size: 14px;
+}
+
+#Our_Blog .content .cards .card .card-content .title {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+
+#Our_Blog .content .cards .card .card-content .title:hover{
+    color: hsl(348, 100%, 59%);
+}
+
+
+#Our_Blog .content .cards .card .card-content .description {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+}
+
+#Our_Blog .content .cards .card .card-content .read-more {
+    display: inline-block;
+    margin-top: 15px;
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#Our_Blog .content .cards .card .card-content .read-more:hover{
+    color: hsl(348, 100%, 59%);
+}
+
+
+/*السكشن الثامن*/
+
+#Contact_Us .content{
+    padding-bottom: 50px;
+}
+
+
+
+#Contact_Us .content .title_1 h1{
+    font-size: 40px;
+    padding-top: 50px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+
+#Contact_Us .content .title_1{
+    margin-bottom: 60px;
+}
+
+#Contact_Us .content .title_1 .devs_1{
+    width: 200px;
+    height: 2px;
+    background-color: hsl(348, 100%, 59%);
+    margin: 10px auto;
+}
+
+#Contact_Us .content .title_1 .devs_2{
+    width: 100px;
+    height: 1px;
+    background-color: hsl(348, 100%, 59%);
+    margin: 10px auto;
+}
+
+#Contact_Us .content .title_1 .devs_3{
+    width: 200px;
+    height: 2px;
+    background-color: hsl(348, 100%, 59%);
+    margin: 10px auto;
+
+}
+
+#Contact_Us .content .container{
+    max-width: 1200px;
+    margin: auto;
+}
+
+input[type=text], select, textarea {
+  width: 100%; 
+  padding: 12px;
+  border: 1px solid #ccc; 
+  border-radius: 4px; 
+  box-sizing: border-box; 
+  margin-top: 6px;
+  margin-bottom: 16px; 
+  resize: vertical 
+}
+
+input[type=submit] {
+  background-color: #ff305b;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type=submit]:hover {
+  background-color: #ff305b;
+}
+
+.container {
+  border-radius: 5px;
+  background-color: #f2f2f2;
+  padding: 20px;
+}
+
+
+
+
+/*السكشن التاسع*/
+
+.footer{
+    background-color: #333333;
+    width: 100% ;
+    align-items: center;
+    text-align: center;
+    color: #ffffff;
+    padding: 30px 0px 30px 0px;
+}
+
+.footer img,p, .icons i{
+    margin: auto;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.icons i{
+    color: #ff305b;
+    font-size: 25px;
+    padding: 0px 10px 0px 10px;
+}
+
+.devs {
+    font-size: 20px;
+    border: #ff305b 1px solid;
+    width: 50%;
+    margin: auto;
+    padding: 10px 0px 10px 0px;
+    border-radius: 50px;
+} 
+
+.devs a{
+    text-decoration: none;
+    color: #ff305b;
+}
+
+.devs .devs_icons i{
+    margin: auto;
+    margin-top: 10px;
+    margin-bottom: 10px;
+        padding: 0px 10px 0px 10px;
+}
